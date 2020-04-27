@@ -27,7 +27,7 @@
 <div id ="container">
 <div id ="animate">
 
-	<img src ="C:\Users\Carol.CORSI-PC\Documents\NetBeansProjects\Animacao\legiao_sera.png" width="90%" class="image_we"/>>
+	
 	</div>
 </div>
 
